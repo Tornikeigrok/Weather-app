@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="api.css">
+    <script src="api.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+
+    <div class="container">
+        <div class="search">
+            <i class="fa-solid fa-location-dot"></i>
+            <div class="input">
+              <input type="search" >
+              <label id="lbl">Enter city</label>
+              </div>
+        <button><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+    
+         <p id="city"></p>
+        <div class="weather-details">
+            <p></p>
+        </div>
+        <div class="more-details">
+            <div class="wind">
+               <i class="fa-solid fa-wind"></i>
+               <div class="windCont">
+                
+               </div>
+            </div>
+            
+            <div class="humid">
+            <i class="fa-solid fa-water"></i>
+             <div class="humidCont">
+               
+             </div>
+            </div>
+        </div>
+    </div>
+     <p id="msg" style="display:none">Please enter a city</p>
+     <p id="nocity" style="display: none;">Please enter a valid city</p>
+</body>
+</html>
